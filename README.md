@@ -23,32 +23,92 @@ My development workflow combines hands-on engineering with AI-assisted tools to 
 - 🗄️ Working with MongoDB and PostgreSQL
 - 📱 Exploring cross-platform mobile development with React Native
 - 🛒 Creating e-commerce experiences and administrative dashboards
-- 🤖 Using AI-assisted development tools to work smarter
+- Building practical, real-world software solutions.
+- Exploring Applied AI and AI-powered application development.
 - 📈 Continuously improving my engineering and system-design skills
 
 ---
 
-## ⚡ Technology Arsenal
 
-<div align="center">
 
-### Frontend & Mobile
+## 🛠️ Technology Arsenal
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,redux" alt="HTML, CSS, JavaScript, React, Next.js and Redux Toolkit"/>
+### Frontend Development
 
-### Backend & APIs
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=html" width="45"/><br/>HTML5
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=css" width="45"/><br/>CSS3
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=bootstrap" width="45"/><br/>Bootstrap
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=js" width="45"/><br/>JavaScript
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=ts" width="45"/><br/>TypeScript
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=react" width="45"/><br/>React.js
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=nextjs" width="45"/><br/>Next.js
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=redux" width="45"/><br/>Redux Toolkit
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=tailwind" width="45"/><br/>Tailwind CSS
+    </td>
+    <td align="center">
+      <img src="https://skillicons.dev/icons?i=react" width="45"/><br/>React Native
+    </td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express.js"/>
+### Backend Development
 
-### Databases
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="45"/><br/>Node.js
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=express" width="45"/><br/>Express.js
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=mongodb" width="45"/><br/>MongoDB
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=postman" width="45"/><br/>Postman
+    </td>
+  </tr>
+</table>
 
-<img src="https://skillicons.dev/icons?i=mongodb,postgres" alt="MongoDB and PostgreSQL"/>
+### Tools & Platforms
 
-### Tools & Development
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code and Postman"/>
-
-</div>
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=git" width="45"/><br/>Git
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=github" width="45"/><br/>GitHub
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=vscode" width="45"/><br/>VS Code
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=vercel" width="45"/><br/>Vercel
+    </td>
+  </tr>
+</table>
 
 
 <b>🧠 Architecture & Engineering Skills</b>
@@ -165,26 +225,48 @@ An HR and workforce management application designed to help organizations manage
 
 ---
 
-## 📊 GitHub Analytics
+
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=kamran-ali-memon&show_icons=true&hide_border=true&bg_color=09090B&title_color=A78BFA&icon_color=06B6D4&text_color=E4E4E7&rank_icon=github" alt="GitHub statistics"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=kamran-ali-memon&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="170" alt="GitHub Statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamran-ali-memon&layout=compact&hide_border=true&bg_color=09090B&title_color=A78BFA&text_color=E4E4E7" alt="Most used programming languages"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kamran-ali-memon&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="170" alt="Most Used Languages"/>
 
 </div>
 
+---
 
-## 💡 My Development Philosophy
+## 🔥 Contribution Streak
 
 <div align="center">
 
-### `Think → Build → Test → Improve → Ship`
+  <img src="https://streak-stats.demolab.com?user=kamran-ali-memon&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="75%" alt="GitHub Contribution Streak"/>
 
-*Great software isn't just about writing code.*
+</div>
 
-*It's about solving problems, creating useful experiences, and improving with every iteration.*
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kamran-ali-memon&theme=tokyo-night&hide_border=true&area=true&custom_title=My%20Contribution%20Activity" width="100%" alt="GitHub Contribution Activity"/>
+
+</div>
+
+---
+
+## 💡 Development Philosophy
+
+<div align="center">
+
+### `Understand → Design → Build → Test → Improve`
+
+*I believe great software starts with understanding the problem.*
+
+*My focus is on building practical solutions, writing maintainable code, and continuously improving through real-world development.*
 
 </div>
 
@@ -192,22 +274,28 @@ An HR and workforce management application designed to help organizations manage
 
 ## 🤝 Let's Connect
 
-Interested in collaborating, discussing development, or building something meaningful? Let's connect.
-
 <div align="center">
 
-<a href="https://linkedin.com/in/kamran-ali-memon-31a90a430" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kamrankam0331@gmail.com" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an Email"/>
+I'm always open to discussing software development, collaborating on interesting projects, and exploring new opportunities.
+
+<br/>
+
+<a href="https://linkedin.com/in/kamran-ali-memon-31a90a430">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
-<a href="https://github.com/kamran-ali-memon" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub"/></a>
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=kamrankam0331@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://github.com/kamran-ali-memon">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
 <br/><br/>
 
-**Thanks for stopping by!** ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4C1D95,100:09090B&height=110&section=footer" width="100%" alt="Decorative footer"/>
+**Thanks for visiting my profile!** ⭐
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4C1D95,100:09090B&height=110&section=footer" width="100%" alt="Profile Footer"/>
 
 <!-- README END -->
