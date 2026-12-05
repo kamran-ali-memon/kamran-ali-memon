@@ -120,29 +120,47 @@ Practical software development workflows enhanced by AI tools and automation.
 
 ---
 
+
 ## 🏆 Featured Projects
 
-<div align="center">
+A selection of full-stack applications I've built, demonstrating my experience in frontend and backend development, database integration, authentication, business workflows, and AI-powered features.
 
-<a href="https://github.com/kamran-ali-memon" target="_blank" rel="noopener noreferrer">
-  <img src="https://img.shields.io/badge/Explore-My_GitHub_Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore GitHub repositories"/>
-</a>
+---
 
-</div>
+### 🛍️ Sastazon.pk — Full-Stack E-commerce Platform
 
-### 🛍️ Sastazon.pk — E-commerce Platform
+A full-stack e-commerce application designed to provide customers with a complete shopping experience while giving administrators tools to manage products, orders, and store operations.
 
-A full-stack e-commerce project focused on product browsing, shopping cart functionality, checkout, order management, and administration.
+**Key Features**
+- Customer and admin authentication with role-based access control.
+- Product catalog and product management.
+- Shopping cart and checkout workflows.
+- Order management and status tracking.
+- Admin dashboard for managing products, orders, and inventory.
+- Cloudinary integration for product image uploads.
+- REST API integration and database-driven operations.
 
-**Tech focus:** Next.js · React · Node.js · Express · MongoDB
+**Tech Stack:** Next.js · React · Node.js · Express.js · MongoDB · Mongoose · Tailwind CSS · Cloudinary
 
-[🌐 Live Website](https://sastazonpk.vercel.app/) · [💻 Source Code](https://github.com/kamran-ali-memon/Sastazon.pk)
+**Links:** [🌐 Live Website](https://sastazonpk.vercel.app/) · [💻 Source Code](https://github.com/kamran-ali-memon/Sastazon.pk)
 
-### 📄 ResumeCraft — Resume Builder
+---
 
-A web project focused on making resume creation more accessible through a dedicated resume-building experience.
+### 👥 PeopleDesk — AI-Powered HR & Workforce Management System
 
-[🌐 Live Demo](https://resume-craft-project.vercel.app/) · [💻 Source Code](https://github.com/kamran-ali-memon/ResumeCraft)
+An HR and workforce management application designed to help organizations manage employee information, streamline administrative workflows, and access workforce-related information through an integrated AI assistant.
+
+**Key Features**
+- Role-based authentication and access control.
+- Employee information and workforce data management.
+- Administrative dashboard and management workflows.
+- Organized employee records and data handling.
+- Integrated AI chatbot for HR-related assistance.
+- Structured application workflows for workforce management.
+
+**Tech Stack:** [Add your actual technologies here]
+
+**Links:** [🌐 Live Demo](YOUR_PEOPLEDESK_DEMO_LINK) · [💻 Source Code](YOUR_PEOPLEDESK_GITHUB_LINK)
 
 
 ---
